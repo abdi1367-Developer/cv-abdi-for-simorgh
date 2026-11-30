@@ -108,6 +108,7 @@ html[data-theme="mono"]{filter:grayscale(1) contrast(1.04)}
 [data-theme="mono"] h2 span,[data-theme="mono"] .date,[data-theme="mono"] .lvl,[data-theme="mono"] .links a:hover,[data-theme="mono"] .fl .btn.on,[data-theme="mono"] #dr a:active{color:#000}
 [data-theme="mono"] h1{background:linear-gradient(110deg,#fff,#9a9a9a 50%,#fff);background-size:200%;-webkit-background-clip:text;background-clip:text}
 [data-theme="mono"] .bar i{background:linear-gradient(90deg,#666,#fff)}
+.hinfo .row .chip.edu{margin-inline-end:0}.lg.s svg{padding:0}
 </style>
 </head>
 <body>
@@ -332,7 +333,7 @@ const cs=[...new Set(C.map(c=>c.p))];
 const rows=C.filter(c=>filt=='all'||c.p==filt);
 const tm=T=>T;
 app.innerHTML=`<section class="hero reveal in" id="about"><div class="term mono"><div><i style="background:#ff5f56"></i><i style="background:#ffbd2e"></i><i style="background:#27c93f"></i></div><div>$ whoami → Abdollah Abdi</div><div>$ role → Product Manager · System Architect</div><div>$ stack → PHP · Python · Node · .NET · Data</div><div class="cur">$ </div></div>
-<div class="htop"><div class="phw"><img class="ph" src="${IMG.me}" alt="${d.name}"><span class="mtag"><b>ESTJ</b><i>${f?'منظم':'Executive'}</i></span></div><div class="hinfo"><h1>${d.name}</h1><div class="role">${d.role}</div><div class="row" style="margin-top:14px"><span class="chip edu">${lg(IMG.iust,'IUST','#fff',1)}<span><span class="e1">${d.edu}</span><span class="e2">${d.edu2}</span></span></span></div></div></div>
+<div class="htop"><div class="phw"><img class="ph" src="${IMG.me}" alt="${d.name}"><span class="mtag"><b>ESTJ</b><i>${f?'منظم':'Executive'}</i></span></div><div class="hinfo"><h1>${d.name}</h1><div class="role">${d.role}</div><div class="row" style="margin-top:14px"><span class="chip edu">${lg(IMG.iust,'IUST','#fff',1)}<span><span class="e1">${d.edu}</span><span class="e2">${d.edu2}</span></span></span><span class="chip edu"><span class="lg s" style="background:#fff"><svg viewBox="-2 -2 28 28" aria-hidden="true"><polygon points="7,2 11,2 13.5,9.5 9.5,9.5" fill="#2563eb"/><polygon points="17,2 13,2 10.5,9.5 14.5,9.5" fill="#dc2626"/><circle cx="12" cy="15" r="6.8" fill="#cfd4dc" stroke="#8b93a1" stroke-width="1.2"/><polygon points="12,11.4 13.1,13.8 15.8,14.1 13.8,15.9 14.4,18.5 12,17.1 9.6,18.5 10.2,15.9 8.2,14.1 10.9,13.8" fill="#8b93a1"/></svg></span><span><span class="e1">${f?'مدال نقره المپیاد ریاضی ۲۰۲۶':'Silver Medal, Mathematics Olympiad 2026'}</span><span class="e2">ICO Official</span></span></span></div></div></div>
 <div class="row wl">${['ice','bf','kh','sp'].map(k=>`<span class="lgw l"><img src="${IMG[k]}" alt=""></span>`).join('')}</div>
 <p style="max-width:860px;color:var(--mu);margin:0">${d.about}</p>
 <div class="mq"><div>${[...TECH,...TECH].map(chip).join('')}</div></div>
